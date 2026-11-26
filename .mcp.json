@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "legal-ai": {
+      "type": "http",
+      "url": "https://legal-ai.pl/api/mcp"
+    }
+  }
+}
