@@ -9,6 +9,7 @@
     "url": "https://legal-ai.pl"
   },
   "homepage": "https://legal-ai.pl/landing/polaczenie-z-claude",
+  "repository": "https://github.com/jmatyja/legal-ai-claude-plugin",
   "documentationUrl": "https://legal-ai.pl/landing/polaczenie-z-claude",
   "supportUrl": "https://legal-ai.pl/landing/kontakt",
   "privacyPolicyUrl": "https://legal-ai.pl/legal/privacy-policy",
