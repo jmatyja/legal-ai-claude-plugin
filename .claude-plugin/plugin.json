@@ -1,7 +1,7 @@
 {
   "name": "legal-ai-polskie-prawo",
   "displayName": "Legal AI – polskie prawo",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Polskie prawo w Claude (Polish law) — AI dla prawników: przepisy, orzeczenia, podatki i interpretacje podatkowe z dosłownymi, sprawdzonymi cytatami oraz sprawy, akta i pisma procesowe kancelarii z Legal AI.",
   "author": {
     "name": "Legal AI sp. z o.o.",
