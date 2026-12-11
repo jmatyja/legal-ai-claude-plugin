@@ -4,6 +4,14 @@ AI dla prawników w Claude: polskie prawo, podatki i sprawy kancelarii w jednej 
 z bazą polskiego prawa Legal AI i z kontem kancelarii w Legal AI: Claude sam sięga po przepis,
 orzeczenie albo interpretację podatkową, cytuje je dosłownie i zapisuje wynik pracy w sprawie.
 
+## Co zmienia w odpowiedziach
+
+W teście na ślepo z 11 grudnia 2026 r. Claude dostał 16 zadań pisarskich (pozwy, apelacje, opinie,
+wezwania) — z wtyczką i bez niej. Z wtyczką napisał lepsze pismo w 15 z 16 zadań (średnia ocena 4,94
+wobec 3,81 w skali 1–5), z mniejszą liczbą poważnych błędów (3 wobec 6), bez ani jednego błędnego
+powołania na 270 sprawdzonych i z dosłownymi cytatami przepisów i orzeczeń (222 wobec 4). Wyniki
+i metoda: https://legal-ai.pl/landing/test-wtyczki-ai-prawo.html
+
 ## Dla kogo
 
 Dla adwokatów, radców prawnych, doradców podatkowych, prawników firmowych i aplikantów — dla każdego
