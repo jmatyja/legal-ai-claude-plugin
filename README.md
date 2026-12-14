@@ -54,6 +54,14 @@ prawa, a nie na pamięci modelu. Polski LegalTech z cytatem i linkiem do źród�
 Konto Legal AI z planem obejmującym konektor Claude: <https://legal-ai.pl/landing/cennik>.
 Instrukcja podłączenia krok po kroku: <https://legal-ai.pl/landing/polaczenie-z-claude>.
 
+## Kredyty API z planu Claude
+
+W planach Claude Max, Ultra i Team Anthropic przyznaje co miesiąc kredyty na Claude API
+(plan Pro ich nie ma). Możesz je wykorzystać także w aplikacji Legal AI: administrator
+organizacji wkleja klucz API z Claude Console w *Moja organizacja* → *Własny klucz API Anthropic*,
+a modele Claude w aplikacji są rozliczane z konta Anthropic, nie z salda Legal AI.
+Opis krok po kroku: <https://legal-ai.pl/landing/polaczenie-z-claude>.
+
 Źródła i interfejs są po polsku i dotyczą prawa polskiego oraz unijnego. Wtyczka przygotowuje
 projekty i wyniki badania źródeł do oceny prawnika; niczego nie składa w sądzie i nie zastępuje
 porady prawnej.
