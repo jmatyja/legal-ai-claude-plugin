@@ -1,7 +1,7 @@
 {
   "name": "legal-ai-polskie-prawo",
   "displayName": "Legal AI – polskie prawo",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Polskie prawo w Claude (Polish law) — AI dla prawników: przepisy, orzeczenia i interpretacje podatkowe z dosłownymi, sprawdzonymi cytatami oraz sprawy, akta i pisma kancelarii z Legal AI. W teście na ślepo Claude z wtyczką napisał lepsze pismo w 15 z 16 zadań. Masz plan Claude Max, Ultra lub Team? Miesięczne kredyty API wykorzystasz też w aplikacji Legal AI, podpinając własny klucz Anthropic.",
   "author": {
     "name": "Legal AI sp. z o.o.",

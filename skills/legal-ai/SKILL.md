@@ -312,7 +312,13 @@ tekście bywa po prostu błędna. Gdy sprawa ma datę z przeszłości:
 - Dla każdego przepisu, na którym opierasz ocenę — także powiązanych i tych, do których odsyła
   przepis główny — wywołaj `get_provision_as_of_date` z dniem zdarzenia. Kilka zdarzeń o różnych
   datach to osobne wywołania. Baza ma teksty jednolite i pierwotne oraz nowelizacje z datami wejścia
-  w życie; nie zakładaj, że zna tylko brzmienie dzisiejsze.
+  w życie; nie zakładaj, że zna tylko brzmienie dzisiejsze. Gdy chodzi o ustęp albo punkt, podaj go
+  w `articleRef` („art. 21 ust. 1 pkt 131”): dostaniesz tę jednostkę z wprowadzeniem do wyliczenia
+  i częścią wspólną, a nie cały artykuł (`[…]` to pominięte jednostki; cały — `wholeArticle: true`).
+- Pole `warning` (na początku wyniku) przekaż użytkownikowi przy tym brzmieniu. Brzmienia
+  z `exact: false` nie nazywaj sprawdzonym ani zweryfikowanym — powiedz, czego nie potwierdzono.
+  Źródłem brzmienia z dnia zdarzenia jest wynik narzędzia (`citeAs`); nie zastępuj go tekstem
+  znalezionym w sieci.
 - Czytaj cały wynik, nie samą treść. `basis` mówi, skąd jest brzmienie; `repealed` i
   `notYetInForce` znaczą, że przepis tego dnia nie obowiązywał — już albo jeszcze (nie podawaj jego
   brzmienia jako obowiązującego), `notAvailable` — że baza nie ma brzmienia na ten dzień (powiedz to
