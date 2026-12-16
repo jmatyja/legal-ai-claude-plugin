@@ -315,11 +315,6 @@ tekście bywa po prostu błędna. Gdy sprawa ma datę z przeszłości:
   w życie; nie zakładaj, że zna tylko brzmienie dzisiejsze. Gdy chodzi o ustęp albo punkt, podaj go
   w `articleRef` („art. 21 ust. 1 pkt 131”): dostaniesz tę jednostkę z wprowadzeniem do wyliczenia
   i częścią wspólną, a nie cały artykuł (`[…]` to pominięte jednostki; cały — `wholeArticle: true`).
-- Pole `warning` to zastrzeżenie bazy do tego brzmienia (np. zmiana, której w treści jeszcze nie
-  ma, albo niepewny dzień wejścia w życie): napisz o nim przy brzmieniu, żeby prawnik je znał.
-  Brzmienia z `exact: false` nie nazywaj sprawdzonym ani zweryfikowanym — powiedz, czego nie
-  potwierdzono. Brzmienie z dnia zdarzenia powołuj z wyniku narzędzia (`citeAs`), nie ze strony
-  znalezionej w sieci.
 - Czytaj cały wynik, nie samą treść. `basis` mówi, skąd jest brzmienie; `repealed` i
   `notYetInForce` znaczą, że przepis tego dnia nie obowiązywał — już albo jeszcze (nie podawaj jego
   brzmienia jako obowiązującego), `notAvailable` — że baza nie ma brzmienia na ten dzień (powiedz to
